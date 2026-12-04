@@ -9,8 +9,8 @@ enableRobotsTXT = true
 [params]
   description = "Sympatric Areas for Artistic Research"
   email = ""
-  instagram = "https://www.instagram.com/artq13_rome/"
-  location = "Viale della Piramide Cestia, 1 — Roma"
+  instagram = "https://www.instagram.com/artq13/"
+  location = "Roma"
 
 [markup]
   [markup.goldmark]
